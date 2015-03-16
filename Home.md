@@ -1,1 +1,1 @@
-![Solver+](http://www.biswa.me/img/Untitled.jpg)
+![Solver+](http://www.biswa.me/img/solver.jpg)
